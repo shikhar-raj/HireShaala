@@ -40,7 +40,14 @@ h2{font-size:clamp(1.5rem,3vw,2.1rem);margin:0 0 10px}
 .card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px}
 .card h3{margin:0 0 6px;font-size:1.05rem}
 .card p{margin:0;color:var(--mute);font-size:.96rem}
-.card .ic{font-size:1.6rem;margin-bottom:8px;display:block}
+.wrap.wide{max-width:1240px}
+.five{display:grid;gap:14px;grid-template-columns:repeat(5,minmax(0,1fr))}
+.five .card{padding:18px}
+.why{display:grid;gap:18px;grid-template-columns:repeat(3,minmax(0,1fr))}
+.center{text-align:center}.sub.center{margin-left:auto;margin-right:auto}
+#features h2,#features .sub{text-align:center}#features .sub{margin-left:auto;margin-right:auto}
+@media(max-width:1000px){.five{grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}.why{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){.why{grid-template-columns:1fr}}
 .steps{counter-reset:s;display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
 .step{position:relative;padding:22px 22px 22px 22px;border:1px solid var(--line);border-radius:14px;background:#fff}
 .step:before{counter-increment:s;content:counter(s);display:inline-flex;width:30px;height:30px;border-radius:50%;background:var(--b600);color:#fff;align-items:center;justify-content:center;font-weight:700;margin-bottom:10px}
@@ -102,39 +109,35 @@ footer{padding:28px 0;color:var(--mute);font-size:.9rem;border-top:1px solid var
   </div>
 </div></section>
 
-<section id="features"><div class="wrap">
+<section id="features"><div class="wrap wide">
   <h2>What you get</h2>
   <p class="sub">Everything an employer uses, from first post to final shortlist.</p>
-  <div class="grid">
-    <div class="card"><span class="ic">📄</span><h3>CV screening with evidence</h3><p>Each CV is scored against your role. Claims are checked against what the candidate links to, such as GitHub projects, and doubts become interview questions.</p></div>
-    <div class="card"><span class="ic">🔒</span><h3>A private hiring brief</h3><p>Tell the system what matters most. Candidates never see the brief, and never see their scores.</p></div>
-    <div class="card"><span class="ic">💬</span><h3>Typed and spoken interviews</h3><p>Candidates answer in writing or talk to an AI interviewer by voice. Spoken answers are transcribed for you to read.</p></div>
-    <div class="card"><span class="ic">👥</span><h3>AI panel rounds</h3><p>Two to five panelists, each with a role, personality and voice. Choose calm turns, a debate, or a challenge style. Candidates are told the style beforehand.</p></div>
-    <div class="card"><span class="ic">💻</span><h3>Coding rounds</h3><p>A problem and an in-browser editor, then follow-up questions on the solution. The code is read and discussed, not run, and the report says so.</p></div>
-    <div class="card"><span class="ic">🧩</span><h3>Build your own process</h3><p>Arrange rounds like a workflow: AI interview, technical, behavioural, HR, coding, panel, or a real person from your team. Set questions, criteria and length per round.</p></div>
-    <div class="card"><span class="ic">📊</span><h3>Scores and round-2 questions</h3><p>A clear score per criterion with the evidence behind it, plus follow-up questions for your own interview.</p></div>
-    <div class="card"><span class="ic">📅</span><h3>Scheduling with Outlook</h3><p>Connect Outlook, offer free slots, and let the candidate pick. The invite goes to both of you, and double bookings are blocked.</p></div>
-    <div class="card"><span class="ic">💰</span><h3>Choose your AI model, see the cost</h3><p>Pick the model behind each step, see what each job, candidate and step costs, and compare the projected cost before you switch.</p></div>
+  <div class="five">
+    <div class="card"><h3>Your own hiring workflow</h3><p>Arrange the rounds for each job: AI, technical, HR, coding, panel or your own team. Set the questions and scoring criteria.</p></div>
+    <div class="card"><h3>CV screening with evidence</h3><p>Each CV is scored against your role. Claims are checked against what the candidate links to, and doubts become interview questions.</p></div>
+    <div class="card"><h3>Typed and spoken interviews</h3><p>Candidates write or talk to an AI interviewer. Spoken answers are transcribed for you to read.</p></div>
+    <div class="card"><h3>AI panel rounds</h3><p>Two to five panelists, each with a role, personality and voice, in a calm, debate or challenge style.</p></div>
+    <div class="card"><h3>Scores and next-round questions</h3><p>A score for each criterion with the evidence behind it, and follow-up questions for your own interview.</p></div>
   </div>
 </div></section>
 
-<section class="alt"><div class="wrap two">
-  <div>
-    <h2>Why teams use it</h2>
-    <ul class="tick">
-      <li>Every applicant gets a real interview, not just a keyword filter</li>
-      <li>First rounds happen when candidates are free, day or night</li>
-      <li>The same questions and criteria for everyone, so comparisons are fairer</li>
-      <li>You read evidence, not just a number</li>
-      <li>Round-2 time goes on the questions that matter</li>
-      <li>Costs are visible per candidate</li>
-    </ul>
+<section class="alt" id="why"><div class="wrap">
+  <h2 class="center">Why choose HireShaala</h2>
+  <p class="sub center">Built to fit the way you hire, whatever the role.</p>
+  <div class="why">
+    <div class="card"><h3>A workflow for every role</h3><p>Design a separate hiring process for each job, with the rounds, questions and criteria that role calls for.</p></div>
+    <div class="card"><h3>Better use of interview time</h3><p>AI handles the initial screening, so your team spends its time on relevant, in-depth questions.</p></div>
+    <div class="card"><h3>Panels tuned to the interview</h3><p>Build an interview panel and adjust its members, their personalities and its style to suit the conversation you need.</p></div>
+    <div class="card"><h3>No scheduling back-and-forth</h3><p>Candidates take their AI interviews at a time that suits them, within the invitation window.</p></div>
+    <div class="card"><h3>Questions that fit your industry</h3><p>Interview questions are shaped by your job description and hiring brief, across industries and sectors.</p></div>
+    <div class="card"><h3>From director to head chef to AI engineer</h3><p>Hire for leadership, hospitality, technology and more on one platform.</p></div>
   </div>
-  <div>
-    <h2>Tools you control</h2>
-    <p class="sub" style="margin-bottom:16px">Everything is set per job and applies to new applicants only, so changing a job never alters someone mid-process.</p>
-    <div class="tools"><span>Hiring brief</span><span>Interview pipeline builder</span><span>Panel designer</span><span>Voice picker</span><span>Round preview</span><span>Calendar</span><span>Model chooser per job</span><span>Cost dashboard</span></div>
-  </div>
+</div></section>
+
+<section><div class="wrap">
+  <h2 class="center">Tools you control</h2>
+  <p class="sub center">Everything is set per job and applies to new applicants only, so changing a job never alters someone mid-process.</p>
+  <div class="tools" style="justify-content:center"><span>Hiring brief</span><span>Interview pipeline builder</span><span>Panel designer</span><span>Voice picker</span><span>Round preview</span><span>Coding rounds</span><span>Calendar</span><span>Model chooser per job</span><span>Cost dashboard</span></div>
 </div></section>
 
 <section><div class="wrap">
